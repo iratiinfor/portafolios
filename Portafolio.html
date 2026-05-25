@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Irati Uriarte — Desarrolladora Java & Backend</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+
+<!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#sobre-mi">
+      <!-- LOGO SVG con iniciales IUI -->
+      <svg class="logo-mark" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="lgr" x1="0" y1="0" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#9f72d4"/>
+            <stop offset="100%" stop-color="#6b3fa0"/>
+          </linearGradient>
+          <linearGradient id="lgt" x1="0" y1="0" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#e8c87a"/>
+            <stop offset="100%" stop-color="#d4a4ff"/>
+          </linearGradient>
+        </defs>
+        <!-- Hexagon background -->
+        <polygon points="21,2 38,11.5 38,30.5 21,40 4,30.5 4,11.5" fill="url(#lgr)" opacity="0.9"/>
+        <polygon points="21,5 35,13 35,29 21,37 7,29 7,13" fill="none" stroke="url(#lgt)" stroke-width="0.8" opacity="0.6"/>
+        <!-- Letters I U I -->
+        <text x="21" y="27" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="13" font-weight="700" fill="white" letter-spacing="1">IUI</text>
+      </svg>
+      <div class="brand-text">
+        Irati Uriarte
+        <span>Dev Java · Backend</span>
+      </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+        <li class="nav-item"><a class="nav-link" href="#formacion">Formación</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════ HERO / SOBRE MÍ ═══════════════════════ -->
+<section id="sobre-mi">
+  <div class="container position-relative">
+    <div class="row align-items-center gy-5">
+
+      <!-- Text -->
+      <div class="col-lg-7">
+        <p class="hero-eyebrow fade-up">Bilbao, Bizkaia · Disponible para nuevos retos</p>
+        <h1 class="hero-name fade-up delay-1">
+          <span class="first">Irati</span>
+          <span class="last">Uriarte</span>
+        </h1>
+        <p class="hero-role fade-up delay-2">
+          Desarrolladora <strong>Java & Backend</strong> · Microservicios · Automatización Industrial
+        </p>
+        <p class="hero-desc fade-up delay-3">
+          Más de 7 años construyendo software robusto: desde aplicaciones para la Administración Pública hasta sistemas de automatización industrial. Me apasiona el código limpio, los retos técnicos y los equipos que crecen juntos.
+        </p>
+        <div class="d-flex flex-wrap gap-3 fade-up delay-4">
+          <a href="#proyectos" class="btn-primary-custom">
+            <i class="bi bi-grid-3x3-gap"></i> Ver proyectos
+          </a>
+          <a href="#contacto" class="btn-outline-custom">
+            <i class="bi bi-envelope"></i> Contáctame
+          </a>
+        </div>
+
+        <div class="hero-stats fade-up delay-4">
+          <div>
+            <div class="stat-num">7+</div>
+            <div class="stat-label">Años de exp.</div>
+          </div>
+          <div>
+            <div class="stat-num">4</div>
+            <div class="stat-label">Empresas</div>
+          </div>
+          <div>
+            <div class="stat-num">10+</div>
+            <div class="stat-label">Tecnologías</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card lateral -->
+      <div class="col-lg-5 fade-up delay-3">
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="section-label mb-3">Stack principal</div>
+
+            <div class="mb-3">
+              <div class="skill-group-label" style="color:var(--lilac)">Backend</div>
+              <span class="skill-badge">Java</span>
+              <span class="skill-badge">Spring</span>
+              <span class="skill-badge">Microservicios</span>
+              <span class="skill-badge">EJB</span>
+              <span class="skill-badge">Servlets</span>
+              <span class="skill-badge">JSP</span>
+              <span class="skill-badge">UDA</span>
+            </div>
+
+            <div class="mb-3">
+              <div class="skill-group-label" style="color:var(--lilac)">Frontend</div>
+              <span class="skill-badge">React</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">HTML</span>
+              <span class="skill-badge">CSS</span>
+              <span class="skill-badge">JQuery</span>
+            </div>
+
+            <div class="mb-3">
+              <div class="skill-group-label" style="color:var(--lilac)">Herramientas & DevOps</div>
+              <span class="skill-badge">Git</span>
+              <span class="skill-badge">Azure</span>
+              <span class="skill-badge">Jira</span>
+              <span class="skill-badge">Postman</span>
+              <span class="skill-badge">Scrum</span>
+              <span class="skill-badge">IntelliJ</span>
+            </div>
+
+            <div>
+              <div class="skill-group-label" style="color:var(--lilac)">Idiomas</div>
+              <span class="lang-badge">Euskera <span class="level">Nativo · EGA</span></span>
+              <span class="lang-badge">Castellano <span class="level">Nativo</span></span>
+              <span class="lang-badge">English <span class="level">B1</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════ PROYECTOS ═══════════════════════ -->
+<section id="proyectos">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-8">
+        <p class="section-label">Trayectoria</p>
+        <h2 class="section-title">Proyectos<br>destacados</h2>
+        <p style="color:#666; font-size:0.92rem; line-height:1.8; max-width:560px;">
+          Selección de los proyectos más relevantes en los que he participado, desde software para organismos públicos hasta sistemas de automatización en entornos industriales exigentes.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-xl-4">
+        <div class="project-card">
+          <div class="project-num">01</div>
+          <div class="project-tag">Gobierno Vasco</div>
+          <h3 class="project-title">Halzeku · ELE · Etxelaguntza</h3>
+          <p class="project-desc">
+            Plataformas digitales para la Administración Pública vasca. Desarrollo full-cycle en Bilbomatica, con ciclos de entrega ágil y normativa estricta de calidad.
+          </p>
+          <div class="mt-3">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">UDA</span>
+            <span class="tech-pill">Spring</span>
+            <span class="tech-pill">SQL</span>
+            <span class="tech-pill">JSP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="project-card">
+          <div class="project-num">02</div>
+          <div class="project-tag">Automatización Industrial</div>
+          <h3 class="project-title">Máquina IKpal · Paletizadora</h3>
+          <p class="project-desc">
+            Desarrollo e implantación in-situ de la paletizadora automática IKpal en Ulma Handling Systems. Gestión del tráfico de cajas y pallets en almacenes automatizados.
+          </p>
+          <div class="mt-3">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">Delphi</span>
+            <span class="tech-pill">Automation Studio</span>
+            <span class="tech-pill">C</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="project-card">
+          <div class="project-num">03</div>
+          <div class="project-tag">Panel de Control</div>
+          <h3 class="project-title">Panel de Mando JdT</h3>
+          <p class="project-desc">
+            Proyecto fin de Máster en Automatización Industrial. Dashboard operativo para el sistema JdT que centraliza la supervisión en tiempo real del entorno automatizado.
+          </p>
+          <div class="mt-3">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">HTML/CSS</span>
+            <span class="tech-pill">XML</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="project-card">
+          <div class="project-num">04</div>
+          <div class="project-tag">Microservicios · Seguridad</div>
+          <h3 class="project-title">Aplicaciones de Seguridad</h3>
+          <p class="project-desc">
+            Desarrollo de microservicios de seguridad e integraciones API para distintas aplicaciones corporativas en Inetum España. Arquitectura orientada a servicios.
+          </p>
+          <div class="mt-3">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">Spring Boot</span>
+            <span class="tech-pill">REST</span>
+            <span class="tech-pill">JSON</span>
+            <span class="tech-pill">Azure</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="project-card">
+          <div class="project-num">05</div>
+          <div class="project-tag">Soporte IT · CAU</div>
+          <h3 class="project-title">CAU Comercial Eroski</h3>
+          <p class="project-desc">
+            Responsable de implantar el departamento de CAU Comercial de Eroski. Coordinación del soporte técnico e informático a nivel corporativo.
+          </p>
+          <div class="mt-3">
+            <span class="tech-pill">ITSM</span>
+            <span class="tech-pill">Soporte N1/N2</span>
+            <span class="tech-pill">Coordinación</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="project-card" style="background:var(--pale); border-color:rgba(107,63,160,0.2);">
+          <div class="project-num" style="color:rgba(107,63,160,0.15)">✦</div>
+          <div class="project-tag" style="background:white;">Próximamente</div>
+          <h3 class="project-title" style="color:var(--violet);">Open to new challenges</h3>
+          <p class="project-desc">
+            Estoy buscando nuevos proyectos donde aportar mi experiencia en Java, microservicios y soluciones backend. ¿Hablamos?
+          </p>
+          <div class="mt-3">
+            <a href="#contacto" class="btn-primary-custom" style="font-size:0.75rem; padding:0.6rem 1.2rem;">
+              <i class="bi bi-arrow-right"></i> Contáctame
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════ EXPERIENCIA ═══════════════════════ -->
+<section id="experiencia">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 mb-5 mb-lg-0">
+        <div style="position:sticky; top:120px;">
+          <p class="section-label">Carrera profesional</p>
+          <h2 class="section-title">Mi<br>experiencia</h2>
+          <p style="color:#666; font-size:0.88rem; line-height:1.8;">
+            Más de 7 años en sectores tan distintos como la administración pública, la industria pesada y la ciberseguridad empresarial me han dado una visión amplia del desarrollo de software.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-7 offset-lg-1">
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-date">Enero 2023 — Actualidad</div>
+            <div class="timeline-company">Inetum España</div>
+            <div class="timeline-role">Desarrolladora Java · Bilbao</div>
+            <ul class="timeline-list">
+              <li>Desarrollo de aplicaciones de seguridad corporativa.</li>
+              <li>Diseño e implementación de microservicios para comunicación entre aplicaciones empresariales.</li>
+            </ul>
+            <div class="mt-2">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">Spring Boot</span>
+              <span class="tech-pill">Microservicios</span>
+              <span class="tech-pill">Azure</span>
+              <span class="tech-pill">Git</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Noviembre 2021 — Enero 2023</div>
+            <div class="timeline-company">Bilbomatica</div>
+            <div class="timeline-role">Desarrolladora Java · Bilbao</div>
+            <ul class="timeline-list">
+              <li>Desarrollo de aplicaciones para el Gobierno Vasco: Halzeku, ELE, Etxelaguntza.</li>
+              <li>Trabajo bajo normativa estricta de la administración pública con estándares de accesibilidad y seguridad.</li>
+            </ul>
+            <div class="mt-2">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">UDA</span>
+              <span class="tech-pill">Spring</span>
+              <span class="tech-pill">JSP</span>
+              <span class="tech-pill">SQL</span>
+              <span class="tech-pill">Scrum</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Octubre 2017 — Octubre 2020</div>
+            <div class="timeline-company">Ulma Handling System</div>
+            <div class="timeline-role">Desarrolladora JDT / IKpal · Oñati</div>
+            <ul class="timeline-list">
+              <li>Desarrollo e implantación en cliente de la máquina IKpal (paletizadora automática).</li>
+              <li>Gestión del tráfico de cajas y pallets en instalaciones de almacén automatizadas.</li>
+              <li>TFM: Desarrollo de panel de mando para el JdT.</li>
+            </ul>
+            <div class="mt-2">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">Delphi</span>
+              <span class="tech-pill">C</span>
+              <span class="tech-pill">Automation Studio</span>
+              <span class="tech-pill">XML</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Noviembre 2010 — Marzo 2013</div>
+            <div class="timeline-company">External Global Services</div>
+            <div class="timeline-role">Operadora CAU · Elorrio</div>
+            <ul class="timeline-list">
+              <li>Teleoperadora del CAU Informático de Eroski.</li>
+              <li>Responsable de implantar el departamento de CAU Comercial de Eroski.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════ FORMACIÓN ═══════════════════════ -->
+<section id="formacion">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-8">
+        <p class="section-label">Educación</p>
+        <h2 class="section-title">Formación<br>académica</h2>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-6">
+
+        <div class="edu-card">
+          <div class="edu-year">2017 — 2018</div>
+          <div class="edu-degree">Máster en Automatización Industrial</div>
+          <div class="edu-school"><i class="bi bi-building me-1"></i>Mondragon Unibertsitatea</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-year">2013 — 2017</div>
+          <div class="edu-degree">Grado en Ingeniería Informática</div>
+          <div class="edu-school"><i class="bi bi-building me-1"></i>UPV/EHU — San Sebastián · Ingeniería de Computadores</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-year">2009 — 2012</div>
+          <div class="edu-degree">Administración de Sistemas Informáticos</div>
+          <div class="edu-school"><i class="bi bi-building me-1"></i>Iurreta GLHB</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-year">2007 — 2009</div>
+          <div class="edu-degree">Desarrollo de Aplicaciones Informáticas</div>
+          <div class="edu-school"><i class="bi bi-building me-1"></i>CIFP Zornotza LHII</div>
+        </div>
+
+      </div>
+
+      <div class="col-lg-6">
+        <div class="skills-section">
+          <p class="section-label">Habilidades técnicas</p>
+          <h3 class="section-title mb-4" style="font-size:2rem;">Stack &amp; Tools</h3>
+
+          <div class="mb-3">
+            <div class="skill-group-label">Lenguajes</div>
+            <div>
+              <span class="skill-badge">Java</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">SQL</span>
+              <span class="skill-badge">C</span>
+              <span class="skill-badge">Delphi</span>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill-group-label">Frontend</div>
+            <div>
+              <span class="skill-badge">HTML5</span>
+              <span class="skill-badge">CSS3</span>
+              <span class="skill-badge">React</span>
+              <span class="skill-badge">JQuery</span>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill-group-label">Backend Java</div>
+            <div>
+              <span class="skill-badge">Spring</span>
+              <span class="skill-badge">EJB</span>
+              <span class="skill-badge">Servlets</span>
+              <span class="skill-badge">JSP</span>
+              <span class="skill-badge">UDA</span>
+              <span class="skill-badge">XML</span>
+              <span class="skill-badge">JSON</span>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill-group-label">IDEs</div>
+            <div>
+              <span class="skill-badge">IntelliJ</span>
+              <span class="skill-badge">Eclipse</span>
+              <span class="skill-badge">VS Code</span>
+              <span class="skill-badge">Automation Studio</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="skill-group-label">Metodologías &amp; herramientas</div>
+            <div>
+              <span class="skill-badge">Scrum</span>
+              <span class="skill-badge">Jira</span>
+              <span class="skill-badge">Azure</span>
+              <span class="skill-badge">Git</span>
+              <span class="skill-badge">Sourcetree</span>
+              <span class="skill-badge">Postman</span>
+              <span class="skill-badge">Trello</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════ CONTACTO ═══════════════════════ -->
+<section id="contacto">
+  <div class="container text-center position-relative">
+    <p class="section-label justify-content-center" style="color:var(--lavender)">¿Hablamos?</p>
+    <h2 class="contact-title">Estoy disponible<br>para nuevos retos</h2>
+    <p class="contact-sub">
+      Si buscas una desarrolladora Java con experiencia sólida en backend, microservicios y entornos ágiles, estaré encantada de conocerte.
+    </p>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-5">
+        <a href="mailto:iuriarte041@gmail.com" class="contact-link">
+          <i class="bi bi-envelope-fill"></i>
+          iuriarte041@gmail.com
+          <i class="bi bi-arrow-right ms-auto"></i>
+        </a>
+        <a href="tel:+34619687782" class="contact-link">
+          <i class="bi bi-telephone-fill"></i>
+          +34 619 687 782
+          <i class="bi bi-arrow-right ms-auto"></i>
+        </a>
+        <a href="#" class="contact-link">
+          <i class="bi bi-linkedin"></i>
+          LinkedIn · Irati Uriarte Ibargaray
+          <i class="bi bi-arrow-right ms-auto"></i>
+        </a>
+        <div class="contact-link" style="cursor:default;">
+          <i class="bi bi-geo-alt-fill"></i>
+          Amorebieta-Etxano, Bizkaia · Euskadi
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer>
+  <span>© 2025 Irati Uriarte Ibargaray · Desarrolladora Java & Backend</span>
+</footer>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Smooth active nav on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.style.color = '';
+          if (link.getAttribute('href') === '#' + entry.target.id) {
+            link.style.color = 'rgba(255,255,255,0.95)';
+          }
+        });
+      }
+    });
+  }, { threshold: 0.4 });
+
+  sections.forEach(s => observer.observe(s));
+
+  // Fade-in on scroll for cards
+  const fadeEls = document.querySelectorAll('.project-card, .edu-card, .timeline-item');
+  const cardObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  fadeEls.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    cardObserver.observe(el);
+  });
+</script>
+</body>
+</html>
